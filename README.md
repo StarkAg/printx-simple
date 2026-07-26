@@ -1,15 +1,3 @@
-# PrintX
-
-A minimal Next.js + TypeScript MVP for print ordering with a sleek black & white theme. This is a production-light shell for local testing.
-
-## Features
-
-- **Single-page user flow**: Upload files, configure print options, pay via UPI QR code
-- **Admin dashboard**: View and manage orders
-- **Google Drive integration**: Placeholder for file uploads (ready to configure)
-- **File handling**: Support for PDF, PNG, JPG, JPEG
-- **Dynamic pricing**: Based on color, paper GSM, and binding options
-
 ## Screenshots
 
 <div align="center">
